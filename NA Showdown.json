@@ -1,6 +1,6 @@
 {
 	"Name": "NA Showdown",
-	"Version": 1796202688,
+	"Version": 1796436901,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -4074,7 +4074,7 @@
 			},
 			"SurvivorOfferings": [
 				2,
-				3
+				5
 			],
 			"KillerOfferings": [
 				5
