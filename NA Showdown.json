@@ -1,6 +1,6 @@
 {
 	"Name": "NA Showdown",
-	"Version": 1796436901,
+	"Version": 1796547483,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -4030,7 +4030,9 @@
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
-				"58"
+				"307",
+				"58",
+				"65"
 			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
