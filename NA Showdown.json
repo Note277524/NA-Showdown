@@ -1,6 +1,6 @@
 {
 	"Name": "NA Showdown",
-	"Version": 1796689310,
+	"Version": 1797281758,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -793,6 +793,7 @@
 			"KillerIndvPerkBans": [
 				"184",
 				"317",
+				"208",
 				"219",
 				"220",
 				"249"
@@ -1129,7 +1130,7 @@
 		{
 			"Name": "The Cannibal",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"33"
 			],
@@ -1730,7 +1731,7 @@
 		{
 			"Name": "The Plague",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"4"
 			],
@@ -2247,7 +2248,7 @@
 		{
 			"Name": "The Twins",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"4"
 			],
@@ -2471,7 +2472,7 @@
 		{
 			"Name": "The Cenobite",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"33"
 			],
@@ -3408,7 +3409,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"33"
+				"49"
 			],
 			"BalanceTiers": [
 				0,
@@ -3546,7 +3547,7 @@
 		{
 			"Name": "The Houndmaster",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"0"
 			],
